@@ -1,0 +1,1 @@
+call .\venv\Scripts\activate.bat && python "g:\NEO Projects\capsule networks\prepare_data.py"

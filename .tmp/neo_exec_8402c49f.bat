@@ -1,0 +1,1 @@
+call .\venv\Scripts\activate.bat && python "g:\NEO Projects\capsule networks\train.py" --batch_size 32 --epochs 30

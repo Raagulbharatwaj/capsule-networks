@@ -1,0 +1,1 @@
+powershell -Command "Get-Content -Path 'g:\NEO Projects\capsule networks\train.py' -TotalCount 500"

@@ -1,0 +1,1 @@
+dir "g:\NEO Projects\capsule networks\data\processed" /s /b | findstr /i "Cat Dog" | head -n 20

@@ -1,0 +1,1 @@
+dir "g:\NEO Projects\capsule networks\data\processed"
